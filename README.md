@@ -1,2 +1,2 @@
 # delta-demo
-demo repo for learning github
+demo repo for learning git & github.
